@@ -14,7 +14,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['avatar/aviv.jpg', 'icons/*.png'],
+      includeAssets: ['avatar/*.webp', 'icons/*.png'],
       manifest: {
         name: 'ממלכת המתמטיקה של אביב',
         short_name: 'ממלכת המתמטיקה',

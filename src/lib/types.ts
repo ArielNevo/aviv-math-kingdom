@@ -101,7 +101,7 @@ export interface GeneratorSpec {
 export interface QuestionBank {
   meta: {
     appName: string
-    student: { name: string; fullName: string; title: string; grade: string; avatarPath: string }
+    student: { name: string; title: string; grade: string; avatarPath: string }
     difficultyLevels: DifficultyLevel[]
     difficultyMode: string[]
     units: Unit[]

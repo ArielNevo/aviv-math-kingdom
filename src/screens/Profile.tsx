@@ -35,14 +35,14 @@ export function Profile() {
   return (
     <div className="mx-auto max-w-md px-4 pb-28">
       <div className="relative mt-4 overflow-hidden rounded-3xl bg-royal-950 text-white">
-        <img src={`${import.meta.env.BASE_URL}avatar/aviv-hero.jpg`} alt="" className="absolute inset-0 h-full w-full object-cover opacity-45" onError={(e) => (e.currentTarget.style.display = 'none')} />
+        <img src={`${import.meta.env.BASE_URL}avatar/kingdom-night.webp`} alt="" className="absolute inset-0 h-full w-full object-cover opacity-45" onError={(e) => (e.currentTarget.style.display = 'none')} />
         <div className="relative flex flex-col items-center gap-2 bg-gradient-to-t from-royal-950 via-royal-950/40 to-transparent px-4 pt-14 pb-5 text-center">
           <Avatar size={110} glow />
           <h1 className="mt-2 text-3xl font-black">
             {META.student.title} {META.student.name} 👑
           </h1>
           <p className="text-sm text-royal-100">
-            {META.student.fullName} · כיתה {META.student.grade} · {levelInfo(s.level).emoji} {levelInfo(s.level).name}
+            כיתה {META.student.grade} · {levelInfo(s.level).emoji} {levelInfo(s.level).name}
           </p>
         </div>
       </div>

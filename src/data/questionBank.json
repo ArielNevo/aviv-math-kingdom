@@ -3,10 +3,9 @@
     "appName": "ממלכת המתמטיקה של אביב",
     "student": {
       "name": "אביב",
-      "fullName": "אביב",
       "title": "המלכה",
       "grade": "ח'",
-      "avatarPath": "/avatar/aviv.jpg"
+      "avatarPath": "/avatar/queen.webp"
     },
     "difficultyLevels": [
       {

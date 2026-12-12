@@ -64,7 +64,7 @@ export function Modal({ open, onClose, children, title }: { open: boolean; onClo
   )
 }
 
-/** Aviv's photo framed with a crown. Falls back to an illustrated avatar if the image is missing. */
+/** Illustrated queen character framed with a crown (never a real photo: the repo is public). Falls back to an inline SVG. */
 export function Avatar({ size = 56, glow = false }: { size?: number; glow?: boolean }) {
   const [failed, setFailed] = useState(false)
   return (
@@ -78,7 +78,7 @@ export function Avatar({ size = 56, glow = false }: { size?: number; glow?: bool
             <path d="M20 26 c0 -12 24 -12 24 0 c0 -16 -24 -16 -24 0Z" fill="#b45309" />
           </svg>
         ) : (
-          <img src={`${import.meta.env.BASE_URL}avatar/aviv.jpg`} alt={META.student.name} className="h-full w-full object-cover" onError={() => setFailed(true)} />
+          <img src={`${import.meta.env.BASE_URL}avatar/queen.webp`} alt={META.student.name} className="h-full w-full object-cover" onError={() => setFailed(true)} />
         )}
       </div>
       <svg viewBox="0 0 40 24" className="absolute left-1/2 -translate-x-1/2 drop-shadow" style={{ width: size * 0.62, top: -size * 0.3 }} aria-hidden>
