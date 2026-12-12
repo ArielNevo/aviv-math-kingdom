@@ -43,7 +43,7 @@ export function Intro({ topic, lessonId, onDone }: { topic: MainTopic; lessonId:
   return (
     <div className="mx-auto flex min-h-[100dvh] max-w-md flex-col">
       <div className="flex items-center gap-3 px-4 pt-[max(env(safe-area-inset-top),0.75rem)] pb-2">
-        <button onClick={onDone} className="text-2xl text-royal-400" aria-label="סגירה">
+        <button onClick={onDone} className="text-2xl text-royal-600" aria-label="סגירה">
           ✕
         </button>
         <div className="flex flex-1 justify-center gap-1.5">

@@ -10,7 +10,7 @@ const VARIANTS: Record<BtnVariant, string> = {
   gold: 'bg-gold-400 text-royal-950',
   pink: 'bg-fuchsia-royal text-white',
   green: 'bg-emerald-500 text-white',
-  red: 'bg-rose-500 text-white',
+  red: 'bg-rose-600 text-white',
   white: 'bg-white text-royal-900 border-2 border-royal-200',
   ghost: 'bg-transparent text-royal-800 shadow-none',
 }
@@ -120,7 +120,7 @@ export function TopBar({ onLevel, onProfile }: { onLevel: () => void; onProfile:
         <button onClick={onProfile} className="pt-3" aria-label="פרופיל">
           <Avatar size={40} />
         </button>
-        <button onClick={onLevel} className="flex items-center gap-1 rounded-full bg-royal-100 px-3 py-1.5 text-sm font-extrabold text-royal-900" aria-label="בחירת רמה">
+        <button onClick={onLevel} className="flex items-center gap-1 rounded-full bg-royal-100 px-3 py-1.5 text-sm font-extrabold text-royal-900" aria-label={`${li.emoji} ${li.name}${adaptive ? ' אדפטיבי' : ''}, בחירת רמה`}>
           <span className="text-lg">{li.emoji}</span>
           {li.name}
           {adaptive && <span className="rounded-full bg-gold-400 px-1.5 text-[10px] text-royal-950">אדפטיבי</span>}

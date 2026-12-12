@@ -229,7 +229,7 @@ export function Settings() {
           </Button>
         </div>
       </Modal>
-      <p className="mt-6 text-center text-xs text-royal-500">נבנה באהבה לאביב 💜 · גרסה 1.0</p>
+      <p className="mt-6 text-center text-xs text-royal-700">נבנה באהבה לאביב 💜 · גרסה 1.0</p>
     </div>
   )
 }

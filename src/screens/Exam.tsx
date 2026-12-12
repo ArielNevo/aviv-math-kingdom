@@ -81,7 +81,7 @@ export function Exam({ onExit, onPractice }: { onExit: () => void; onPractice: (
             <button
               key={k}
               onClick={() => setI(k)}
-              className={`h-8 w-8 shrink-0 rounded-lg text-sm font-black ${k === i ? 'bg-royal-700 text-white' : answers[k] ? 'bg-royal-200 text-royal-900' : 'bg-white text-royal-400 ring-1 ring-royal-100'}`}
+              className={`h-8 w-8 shrink-0 rounded-lg text-sm font-black ${k === i ? 'bg-royal-700 text-white' : answers[k] ? 'bg-royal-200 text-royal-900' : 'bg-white text-royal-600 ring-1 ring-royal-100'}`}
             >
               {k + 1}
             </button>
@@ -174,7 +174,7 @@ function ExamResults({
                 {v.c}/{v.t}
               </span>
             </div>
-            <ProgressBar value={v.c / v.t} color={v.c / v.t >= 0.75 ? 'bg-emerald-500' : v.c / v.t >= 0.5 ? 'bg-gold-400' : 'bg-rose-500'} />
+            <ProgressBar value={v.c / v.t} color={v.c / v.t >= 0.75 ? 'bg-emerald-500' : v.c / v.t >= 0.5 ? 'bg-gold-400' : 'bg-rose-600'} />
           </div>
         ))}
       </Card>

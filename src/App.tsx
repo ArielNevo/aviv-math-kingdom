@@ -117,7 +117,7 @@ export default function App() {
                   setTab(t.id)
                   window.scrollTo({ top: 0 })
                 }}
-                className={`flex min-w-14 flex-col items-center rounded-xl px-2 py-1 text-xs font-bold ${tab === t.id ? 'bg-royal-100 text-royal-900' : 'text-royal-500'}`}
+                className={`flex min-w-14 flex-col items-center rounded-xl px-2 py-1 text-xs font-bold ${tab === t.id ? 'bg-royal-100 text-royal-900' : 'text-royal-700'}`}
                 aria-current={tab === t.id ? 'page' : undefined}
               >
                 <span className={`text-2xl ${tab === t.id ? '' : 'opacity-70 grayscale-[0.4]'}`}>{t.icon}</span>

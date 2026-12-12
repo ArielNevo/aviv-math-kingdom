@@ -191,7 +191,7 @@ export function Runner({ title, source, lessonId, usesHearts, fixedLevel, onExit
   return (
     <div className="mx-auto flex min-h-[100dvh] max-w-md flex-col px-4" ref={topRef}>
       <div className="sticky top-0 z-20 -mx-4 flex items-center gap-3 bg-cream/95 px-4 pt-[max(env(safe-area-inset-top),0.75rem)] pb-3 backdrop-blur">
-        <button onClick={() => setQuit(true)} className="text-2xl text-royal-400" aria-label="יציאה">
+        <button onClick={() => setQuit(true)} className="text-2xl text-royal-600" aria-label="יציאה">
           ✕
         </button>
         <ProgressBar value={progress} />

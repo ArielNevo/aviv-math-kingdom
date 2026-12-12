@@ -142,8 +142,8 @@ function LessonNode({ lesson, offset, isCurrent, unitColor, onLesson }: { lesson
         <span className={unlocked ? '' : 'opacity-50 grayscale'}>{unlocked ? icon : '🔒'}</span>
         {done && prog.best >= 1 && <span className="absolute -top-1 -right-1 text-lg">💎</span>}
       </motion.button>
-      <span className={`mt-2 max-w-[140px] text-center text-sm leading-tight font-bold ${unlocked ? 'text-royal-900' : 'text-zinc-400'}`}>{lesson.title}</span>
-      {tip && !unlocked && <span className="mt-1 text-xs text-zinc-500">סיימי את השלב הקודם כדי לפתוח</span>}
+      <span className={`mt-2 max-w-[140px] text-center text-sm leading-tight font-bold ${unlocked ? 'text-royal-900' : 'text-zinc-500'}`}>{lesson.title}</span>
+      {tip && !unlocked && <span className="mt-1 text-xs text-zinc-600">סיימי את השלב הקודם כדי לפתוח</span>}
     </div>
   )
 }
@@ -205,7 +205,7 @@ function KingdomOverview() {
             aria-label={u.title}
           >
             <img src={`${import.meta.env.BASE_URL}art/${u.art}.webp`} alt="" className={`w-full drop-shadow-lg ${unlocked ? '' : 'opacity-60 grayscale'}`} />
-            <span className={`-mt-2 rounded-full px-2 py-0.5 text-[11px] font-black whitespace-nowrap shadow ${done ? 'bg-gold-400 text-royal-950' : unlocked ? 'bg-white text-royal-900' : 'bg-zinc-200 text-zinc-500'}`}>
+            <span className={`-mt-2 rounded-full px-2 py-0.5 text-[11px] font-black whitespace-nowrap shadow ${done ? 'bg-gold-400 text-royal-950' : unlocked ? 'bg-white text-royal-900' : 'bg-zinc-200 text-zinc-600'}`}>
               {done ? '👑 ' : !unlocked ? '🔒 ' : started ? '⚔️ ' : ''}
               {u.title.split(' — ')[0]}
             </span>
